@@ -1,0 +1,22 @@
+# Dependencies - never push these
+node_modules/
+hostel-api/node_modules/
+hostel-frontend/node_modules/
+
+# Environment variables - NEVER push these
+.env
+.env.local
+.env.production
+hostel-api/.env
+
+# Build output
+hostel-frontend/dist/
+hostel-frontend/build/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
